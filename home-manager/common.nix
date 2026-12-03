@@ -81,6 +81,11 @@ in {
   nixpkgs = {
     config = {
       allowUnfree = true;
+      # TODO: drop after zotero 11 (firefox 153) lands in nixpkgs.
+      # Matches nixos/common.nix; needed because HM uses its own pkgs instance.
+      permittedInsecurePackages = [
+        "firefox-esr-140-bin-unwrapped-140.17.0esr"
+      ];
     };
   };
 

@@ -21,6 +21,11 @@
     # Configure nixpkgs behaviour for the system
     config = {
       allowUnfree = true;
+      # TODO: drop after zotero 11 (firefox 153) lands in nixpkgs.
+      # zotero 10 vendors firefox-esr-140-bin, EOL 2026-10-13, marked insecure in 26.11.
+      permittedInsecurePackages = [
+        "firefox-esr-140-bin-unwrapped-140.17.0esr"
+      ];
     };
   };
 
@@ -32,7 +37,7 @@
   in {
     settings = {
       # Enable the new Nix CLI and flakes
-      experimental-features = "nix-command flakes";
+      experimental-features = ["nix-command" "flakes"];
     };
 
     # Disable legacy channels by default
