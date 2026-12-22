@@ -16,7 +16,6 @@
       htop
       unzip
       zip
-      texliveFull
       pciutils
       dust
       duf
@@ -25,8 +24,6 @@
       yt-dlp
       distrobox
       typst
-      polylux2pdfpc
-      pdfpc
       (python3.withPackages (ps: [ps.numpy ps.scipy ps.cvxpy ps.matplotlib ps.sympy ps.jupyterlab ps.torch ps.pandas ps.polars ps.scikit-learn]))
       nvtopPackages.full
       xauth
@@ -39,12 +36,9 @@
       firefox
       chromium
       signal-desktop
-      zotero
       rhythmbox
       easyeffects
       discord
-      zoom-us
-      slack
       onlyoffice-desktopeditors
       (prismlauncher.override {
         jdks = [

@@ -16,13 +16,4 @@ in {
     ++ (with pkgs; [
       blender
     ]);
-
-  xdg.desktopEntries.matlab = lib.mkForce {
-    categories = ["Utility" "TextEditor" "Development" "IDE"];
-    icon = "matlab";
-    mimeType = ["text/x-octave" "text/x-matlab"];
-    name = "Matlab";
-    type = "Application";
-    exec = "nvidia-offload /home/neelay/.local/bin/matlab -desktop -nosoftwareopengl %F";
-  };
 }
