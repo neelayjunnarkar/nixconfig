@@ -32,6 +32,7 @@
       poppler-utils
       wineWow64Packages.stable
       gh
+      rust-analyzer
       # Graphical applications
       firefox
       chromium
@@ -59,6 +60,7 @@
       nerd-fonts.caskaydia-cove
     ]
     ++ (with pkgs-unstable; [
+      opencode-desktop
       ])
     ++ [
       inputs.insanity.packages.${pkgs.stdenv.hostPlatform.system}.default
